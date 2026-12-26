@@ -1,0 +1,7 @@
+﻿,Запись,Группа,Поле,Значение,Низ,Верх
+0,254,Gentoo,culmen_length_mm,59.6,38.925,55.925
+1,20,Adelie,culmen_depth_mm,21.5,15.25,21.25
+2,29,Adelie,flipper_length_mm,172.0,172.5,208.5
+3,130,Adelie,flipper_length_mm,210.0,172.5,208.5
+4,190,Chinstrap,body_mass_g,4800.0,2793.75,4643.75
+5,191,Chinstrap,body_mass_g,2700.0,2793.75,4643.75

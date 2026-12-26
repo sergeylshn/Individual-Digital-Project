@@ -1,0 +1,8 @@
+﻿,До,После заполнения,Для моделирования,Константа до,Полностью пуст
+species,3,3,3,False,False
+island,3,3,3,False,False
+culmen_length_mm,164,165,164,False,False
+culmen_depth_mm,80,80,80,False,False
+flipper_length_mm,55,55,55,False,False
+body_mass_g,94,94,94,False,False
+sex,2,3,3,False,False

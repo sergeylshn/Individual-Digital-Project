@@ -1,0 +1,17 @@
+﻿,Группа,Поле,База,Низ,Верх,Вне
+0,Все,culmen_length_mm,342,25.312500000000004,62.412499999999994,0
+1,Adelie,culmen_length_mm,151,30.75,46.75,0
+2,Chinstrap,culmen_length_mm,68,39.2625,58.16250000000001,0
+3,Gentoo,culmen_length_mm,123,38.925,55.925,1
+4,Все,culmen_depth_mm,342,10.95,23.349999999999998,0
+5,Adelie,culmen_depth_mm,151,15.25,21.25,1
+6,Chinstrap,culmen_depth_mm,68,14.650000000000002,22.249999999999996,0
+7,Gentoo,culmen_depth_mm,123,11.95,17.95,0
+8,Все,flipper_length_mm,342,155.5,247.5,0
+9,Adelie,flipper_length_mm,151,172.5,208.5,2
+10,Chinstrap,flipper_length_mm,68,176.0,216.0,0
+11,Gentoo,flipper_length_mm,123,198.5,234.5,0
+12,Все,body_mass_g,342,1750.0,6550.0,0
+13,Adelie,body_mass_g,151,2375.0,4975.0,0
+14,Chinstrap,body_mass_g,68,2793.75,4643.75,2
+15,Gentoo,body_mass_g,123,3500.0,6700.0,0
